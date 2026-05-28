@@ -1,0 +1,15 @@
+safetensors==0.5.3
+diffusers==0.29.0
+transformers
+tokenizers>=0.21
+accelerate>=1.0.0
+resemble-perth @ git+https://github.com/resemble-ai/Perth.git@master
+chatterbox-tts
+conformer==0.3.2
+s3tokenizer
+pyloudnorm
+pykakasi==2.3.0
+kokoro==0.9.4
+soundfile
+gradio>=5.9.0
+nltk
